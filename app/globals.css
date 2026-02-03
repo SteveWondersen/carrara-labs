@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-carrara-cream: #EBE8E4;
+  --color-carrara-dark: #2E2B2B;
+  --color-carrara-orange: #EB4C17;
+  --color-carrara-muted: #6B6B6B;
+  --color-carrara-placeholder: #D8D5D0;
+  
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-carrara-cream);
+  color: var(--color-carrara-dark);
+  font-family: var(--font-sans);
+}
+
+/* Smooth link transitions */
+a {
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.7;
+}
